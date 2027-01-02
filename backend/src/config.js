@@ -16,7 +16,7 @@ const schema = z.object({
   // credential is configured; the browser never receives it.
   CIRCLE_API_KEY: z.string().min(1).optional(),
   ARC_TESTNET_RPC_URL: z.string().url().default("https://rpc.testnet.arc.network"),
-  ARC_TESTNET_RPC_FALLBACK_URL: z.string().url().default("https://rpc.solidrpc.io/public/evm/5042002"),
+  ARC_TESTNET_RPC_FALLBACK_URL: z.string().url().default("https://public.solidrpc.io/evm/5042002"),
   // Gateway source-chain reads (deposit approve/allowance/balance) never share
   // the Arc provider above: every funding source is a distinct chain with its
   // own RPC. One pair per deposit source network in gatewayNetworks; the
